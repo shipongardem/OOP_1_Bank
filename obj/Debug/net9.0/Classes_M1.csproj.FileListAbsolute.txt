@@ -1,0 +1,14 @@
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\bin\Debug\net9.0\Classes_M1.exe
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\bin\Debug\net9.0\Classes_M1.deps.json
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\bin\Debug\net9.0\Classes_M1.runtimeconfig.json
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\bin\Debug\net9.0\Classes_M1.dll
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\bin\Debug\net9.0\Classes_M1.pdb
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.AssemblyInfoInputs.cache
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.AssemblyInfo.cs
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.csproj.CoreCompileInputs.cache
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.dll
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\refint\Classes_M1.dll
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.pdb
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\Classes_M1.genruntimeconfig.cache
+D:\Program Files\CaixaVerso\Microsoft_OOP_1_bank\Classes_M1\obj\Debug\net9.0\ref\Classes_M1.dll
